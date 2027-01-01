@@ -13,7 +13,7 @@ python-dotenv>=1.0.0  # capped by aider-chat; see apps/worker/requirements.txt
 PyGithub>=2.10.0
 
 # Orchestrator dependencies
-slack-bolt>=1.30.0
+slack-bolt>=1.31.2
 slack-sdk>=3.44.1
 celery>=5.6.3
 redis>=5.3.1
