@@ -7,4 +7,4 @@ python-dotenv>=1.0.0  # capped by aider-chat; see apps/worker/requirements.txt
 requests>=2.31.0  # For downloading images from Slack; capped by aider-chat, see apps/worker/requirements.txt
 
 # Shared dependencies (install from ../shared)
-PyGithub>=2.10.0
+PyGithub>=2.11.0
